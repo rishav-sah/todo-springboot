@@ -1,0 +1,77 @@
+# From Spring Initializr
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# -----------------------------
+# Additions (recommended)
+# -----------------------------
+
+# Spring Boot / configs
+# Ignore environment-specific config files, keep the defaults tracked
+application-*.properties
+application-*.yml
+!application.properties
+!application.yml
+
+# dotenv and local env files
+.env
+.env.*
+*.env
+*.env.*
+
+# Logs & temp
+logs/
+*.log
+*.tmp
+*.swp
+*.swo
+
+# OS files
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# Linux backup files
+*~
+
+# Build artifacts (belt-and-suspenders)
+*.class
+*.jar
+*.war
+*.ear
