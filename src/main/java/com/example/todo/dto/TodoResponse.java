@@ -8,6 +8,7 @@ public class TodoResponse {
     private String description;
     private boolean completed;
     private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
 
     // ✅ Add setters (required for service layer to populate response)
 
@@ -31,6 +32,10 @@ public class TodoResponse {
         this.createdAt = createdAt;
     }
 
+    public void setUpdatedAt(LocalDateTime updatedAt) {
+        this.updatedAt = updatedAt;
+    }
+
     // Optional: Add getters (in case needed for serialization or tests)
 
     public Long getId() {
@@ -51,5 +56,9 @@ public class TodoResponse {
 
     public LocalDateTime getCreatedAt() {
         return createdAt;
+    }
+
+    public LocalDateTime getUpdatedAt() {
+        return updatedAt;
     }
 }

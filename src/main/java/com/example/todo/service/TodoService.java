@@ -7,6 +7,7 @@ import com.example.todo.model.Todo;
 import com.example.todo.repository.TodoRepository;
 import org.springframework.stereotype.Service;
 
+import java.time.LocalDateTime;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -44,6 +45,7 @@ public class TodoService {
 
         todo.setTitle(request.getTitle());
         todo.setDescription(request.getDescription());
+        todo.setUpdatedAt(LocalDateTime.now());
         return toResponse(repository.save(todo));
     }
 
@@ -57,6 +59,7 @@ public class TodoService {
         Todo todo = repository.findById(id)
                 .orElseThrow(() -> new TodoNotFoundException(id));
         todo.setCompleted(true);
+        todo.setUpdatedAt(LocalDateTime.now());
         return toResponse(repository.save(todo));
     }
 
@@ -67,6 +70,7 @@ public class TodoService {
         res.setDescription(todo.getDescription());
         res.setCompleted(todo.isCompleted());
         res.setCreatedAt(todo.getCreatedAt());
+        res.setUpdatedAt(todo.getUpdatedAt());
         return res;
     }
 }
